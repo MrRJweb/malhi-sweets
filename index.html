@@ -1,0 +1,1190 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malhi Sweets — Restaurant et Sucreries · Parc-Extension, Montréal · depuis 1996</title>
+<meta name="description" content="Restaurant punjabi et comptoir de mithai à Parc-Extension depuis 1996. Curry de chèvre, thalis, samosas, sucreries indiennes à la livre et boîtes-cadeaux. 880, rue Jarry O, Montréal. Fermé le mardi.">
+<meta property="og:title" content="Malhi Sweets — trente ans de douceur · Parc-Extension, Montréal">
+<meta property="og:description" content="Restaurant indien et comptoir de sucreries depuis 1996. Commandez sur UberEats ou SkipTheDishes — fermé le mardi.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_CA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23E8940C'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%237C9A6D'/%3E%3Ccircle cx='20' cy='14' r='1.6' fill='%23FBF5E9'/%3E%3Ccircle cx='15' cy='20' r='1.8' fill='%23B4566B'/%3E%3C/svg%3E">
+<!--
+  ─────────────────────────────────────────────────────────────────────────
+  MALHI SWEETS · REFONTE 30e ANNIVERSAIRE · 2026
+  Remplace le site WYSIWYG Web Builder 10 (~2014).
+  Kill list honorée : Music.mp3 ✕ · Welcome.gif ✕ · *.bmp ✕ — rien ne survit.
+  Structure inspirée des PATTERNS d'amritpalace.com uniquement (aucun asset,
+  aucun texte repris). Palette tirée des sucreries : pistache, kesar, rose, crème.
+  Prix : carte de livraison SkipTheDishes, juillet 2026 (en salle : peuvent différer).
+  ─────────────────────────────────────────────────────────────────────────
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "priceRange": "$$",
+  "image": "https://menu-images-static.skipthedishes.com/images/resized/large-e84fa19f321d19856ac5.jpg",
+  "name": "Malhi Sweets Restaurant et Sucreries",
+  "alternateName": "Malhi Sweet Indian Cuisine",
+  "servesCuisine": ["Indian", "Punjabi", "Mithai"],
+  "foundingDate": "1996",
+  "telephone": "+1-514-273-0407",
+  "email": "malhi@malhisweets.ca",
+  "url": "https://malhisweets.ca",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "880, rue Jarry Ouest",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "postalCode": "H3N 2P1",
+    "addressCountry": "CA"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.3",
+    "reviewCount": "1094",
+    "bestRating": "5"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "11:00",
+    "closes": "22:30"
+  }],
+  "sameAs": [
+    "https://www.facebook.com/malhisweets/",
+    "https://www.instagram.com/malhisweets/"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,50..100,0..1;1,9..144,300..700,50..100,0..1&family=Archivo:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
+<style>
+/* ————— tokens ————— */
+:root{
+  --creme:#FBF5E9;          /* crème de lait — fond */
+  --creme-2:#F4EAD5;        /* crème chauffée — cartes */
+  --pistache:#7C9A6D;       /* pistache feuille */
+  --pistache-fonce:#3F5A38; /* pistache profonde — titres, footer */
+  --kesar:#E8940C;          /* safran kesar — CTA */
+  --kesar-fonce:#A96603;    /* kesar hover / texte */
+  --rose:#EFC3CC;           /* rose barfi — bandes */
+  --rose-pale:#F7E3E7;
+  --rose-fonce:#A84A61;     /* rose profonde — accents */
+  --encre:#2B2419;          /* encre chaude */
+  --encre-60:rgba(43,36,25,.62);
+  --ligne:rgba(63,90,56,.22);
+  --verre:rgba(255,255,255,.42);
+  --bois:#5E401E; --bois-2:#7A5426; --laiton:#C89A4B;
+  --f-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --f-body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --max:1180px;
+  --r:14px;
+  --pad:clamp(20px,4.5vw,56px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--f-body);
+  background:var(--creme);
+  color:var(--encre);
+  font-size:16.5px;line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--kesar);color:var(--creme)}
+img{max-width:100%;display:block}
+a{color:var(--pistache-fonce)}
+a:hover{color:var(--kesar-fonce)}
+:focus-visible{outline:3px solid var(--kesar);outline-offset:3px;border-radius:4px}
+
+/* ————— type ————— */
+h1,h2,h3,.display{
+  font-family:var(--f-display);
+  font-weight:430;
+  font-variation-settings:"SOFT" 92,"opsz" 120;
+  letter-spacing:-.015em;
+  color:var(--encre);
+  text-transform:lowercase;
+}
+.display-xl{font-size:clamp(52px,9.2vw,124px);line-height:.94}
+.display-l{font-size:clamp(38px,5.6vw,72px);line-height:1.02}
+.display-m{font-size:clamp(28px,3.6vw,44px);line-height:1.08}
+.eyebrow{
+  font-family:var(--f-body);
+  font-size:12.5px;letter-spacing:.17em;text-transform:lowercase;
+  color:var(--kesar-fonce);font-weight:600;
+  display:flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--kesar);border-radius:2px;flex:none}
+.eyebrow.vert{color:var(--pistache-fonce)}
+.eyebrow.vert::before{background:var(--pistache)}
+.eyebrow.rose{color:var(--rose-fonce)}
+.eyebrow.rose::before{background:var(--rose-fonce)}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--encre-60);max-width:56ch}
+.small{font-size:13.5px;color:var(--encre-60)}
+
+/* ————— pastilles de révision (plus utilisées en v1 finale) ————— */
+.todo{
+  display:inline-flex;align-items:center;gap:5px;
+  font-family:var(--f-body);font-size:10.5px;font-weight:700;letter-spacing:.06em;
+  color:#8a4a00;background:#FFE8C2;border:1px dashed #D89234;border-radius:20px;
+  padding:2px 9px;vertical-align:middle;white-space:nowrap;text-transform:uppercase;
+}
+.todo::before{content:"⚑";font-size:10px}
+
+/* ————— layout util ————— */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(64px,9vw,120px) 0}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-family:var(--f-body);font-weight:600;font-size:15px;letter-spacing:.02em;
+  padding:14px 26px;border-radius:40px;border:1.5px solid transparent;
+  cursor:pointer;text-decoration:none;transition:transform .15s ease,background .15s ease,color .15s,border-color .15s;
+}
+.btn:active{transform:scale(.97)}
+.btn-kesar{background:var(--kesar);color:#fff}
+.btn-kesar:hover{background:var(--kesar-fonce);color:#fff}
+.btn-ghost{background:transparent;color:var(--pistache-fonce);border-color:var(--pistache-fonce)}
+.btn-ghost:hover{background:var(--pistache-fonce);color:var(--creme)}
+.btn-creme{background:var(--creme);color:var(--pistache-fonce)}
+.btn-creme:hover{background:#fff}
+
+/* ————— photo slots : vraie photo (ancien site) + repli stylé ————— */
+.ph{position:relative;overflow:hidden;border-radius:var(--r);background:var(--creme-2)}
+.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.ph .ph-fill{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:var(--pistache-fonce)}
+.ph .ph-fill b{font-family:var(--f-display);font-weight:500;font-size:19px;text-transform:lowercase}
+.ph .ph-fill span{font-size:11px;letter-spacing:.08em;opacity:.75}
+.ph[data-tint="kesar"] .ph-fill{background:linear-gradient(160deg,#F6C877 0%,#E8940C 68%,#B36B05 100%)}
+.ph[data-tint="rose"] .ph-fill{background:linear-gradient(160deg,var(--rose-pale),var(--rose) 55%,#D98A9C)}
+.ph[data-tint="pistache"] .ph-fill{background:linear-gradient(160deg,#DCE8CF,#9DB58B 60%,var(--pistache))}
+.ph[data-tint="creme"] .ph-fill{background:linear-gradient(160deg,#FFFBF2,var(--creme-2) 60%,#E4D3AE)}
+.ph[data-tint] .ph-fill b,.ph[data-tint] .ph-fill span{color:rgba(43,36,25,.82)}
+.ph.loaded .ph-fill{background:linear-gradient(to top,rgba(30,24,14,.55),transparent 55%)}
+.ph.loaded .ph-fill b,.ph.loaded .ph-fill span{color:#fff}
+</style>
+<style>
+/* ————— barre utilitaire (mardi honnête, partout) ————— */
+.topbar{background:var(--pistache-fonce);color:var(--creme);font-size:12.5px;letter-spacing:.05em}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:7px;padding-bottom:7px}
+.topbar b{color:#FFD9A0;font-weight:700}
+.lang{display:flex;gap:2px;border:1px solid rgba(251,245,233,.4);border-radius:20px;padding:2px}
+.lang button{background:none;border:0;color:var(--creme);font:600 11.5px var(--f-body);letter-spacing:.08em;padding:3px 10px;border-radius:16px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--creme);color:var(--pistache-fonce)}
+
+/* ————— header ————— */
+header.site{position:sticky;top:0;z-index:60;background:rgba(251,245,233,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--ligne)}
+header.site .wrap{display:flex;align-items:center;gap:26px;padding-top:14px;padding-bottom:14px}
+.brand{font-family:var(--f-display);font-size:27px;font-weight:520;text-transform:lowercase;letter-spacing:-.01em;color:var(--encre);text-decoration:none;line-height:1;flex:none}
+.brand small{display:block;font-family:var(--f-body);font-size:10px;letter-spacing:.22em;color:var(--kesar-fonce);font-weight:600;margin-top:3px}
+nav.main{display:flex;gap:22px;margin-left:auto}
+nav.main a{font-size:14.5px;font-weight:600;color:var(--encre-60);text-decoration:none;text-transform:lowercase;padding:6px 2px;border-bottom:2px solid transparent}
+nav.main a:hover{color:var(--encre)}
+nav.main a[aria-current="page"]{color:var(--pistache-fonce);border-bottom-color:var(--kesar)}
+.hdr-cta{display:flex;gap:10px;align-items:center}
+.hdr-cta .btn{padding:10.5px 20px;font-size:14px}
+
+/* sélecteur de plateforme (pattern Amrit « choose restaurant » → « choose platform ») */
+.drop{position:relative}
+.drop-menu{
+  position:absolute;top:calc(100% + 10px);right:0;min-width:250px;
+  background:#fff;border:1px solid var(--ligne);border-radius:16px;
+  box-shadow:0 18px 44px rgba(43,36,25,.16);padding:10px;display:none;z-index:70;
+}
+.drop.open .drop-menu{display:block}
+.drop-menu p{font-size:11px;letter-spacing:.14em;color:var(--encre-60);padding:4px 10px 8px;text-transform:lowercase}
+.drop-menu a{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:11px;text-decoration:none;font-weight:600;font-size:15px;color:var(--encre)}
+.drop-menu a:hover{background:var(--creme)}
+.drop-menu a small{margin-left:auto;font-weight:500;color:var(--encre-60);font-size:11.5px}
+.plat{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font:700 11px var(--f-body);color:#fff;flex:none}
+.plat.uber{background:#05391f}
+.plat.skip{background:#F36D00}
+.plat.tel{background:var(--pistache-fonce)}
+.caret{width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.drop.open .caret{transform:rotate(-135deg) translateY(-1px)}
+.burger{display:none;margin-left:auto;background:none;border:1.5px solid var(--pistache-fonce);color:var(--pistache-fonce);border-radius:10px;padding:8px 12px;font:600 14px var(--f-body);cursor:pointer}
+
+/* ————— héros : gros titres entrelacés d'eyebrows (pattern Amrit) ————— */
+.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:stretch;padding:0;overflow:hidden}
+.hero-photo{position:absolute;inset:0;border-radius:0}
+.hero-photo .ph-fill{padding:26px}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(92deg,var(--creme) 0%,rgba(251,245,233,.94) 34%,rgba(251,245,233,.55) 58%,rgba(251,245,233,0) 82%)}
+.hero .wrap{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding-top:70px;padding-bottom:60px;width:100%}
+.hero .stack{display:flex;flex-direction:column;gap:6px}
+.hero .stack .eyebrow{margin:8px 0 2px 6px}
+.hero .lede{margin:22px 0 26px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-ctas .drop-menu{left:0;right:auto}
+.badge{
+  margin-top:34px;display:inline-flex;align-items:center;gap:14px;
+  background:#fff;border:1px solid var(--ligne);border-radius:16px;
+  padding:12px 18px;box-shadow:0 10px 30px rgba(43,36,25,.10);width:max-content;max-width:100%;
+}
+.badge .stars{color:var(--kesar);font-size:15px;letter-spacing:2px}
+.badge .note{font-family:var(--f-display);font-size:26px;font-weight:560;line-height:1}
+.badge .note span{font-size:13px;color:var(--encre-60);font-family:var(--f-body);font-weight:500}
+.badge .src{font-size:11.5px;color:var(--encre-60);line-height:1.35}
+.badge .g{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;font:700 14px var(--f-body);color:#fff;background:conic-gradient(#4285F4 0 25%,#EA4335 0 50%,#FBBC05 0 75%,#34A853 0)}
+.hero-hours{margin-top:16px;font-size:13px;color:var(--encre-60)}
+.hero-hours b{color:var(--rose-fonce)}
+
+/* ————— bandes éditoriales ————— */
+.band-rose{background:linear-gradient(180deg,var(--rose-pale),var(--rose) 140%)}
+.band-creme2{background:var(--creme-2)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.split .ph{aspect-ratio:4/3;box-shadow:0 22px 50px rgba(43,36,25,.14)}
+.photo-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.photo-duo .ph:first-child{transform:rotate(-1.2deg)}
+.photo-duo .ph:last-child{transform:rotate(1.1deg) translateY(14px)}
+.checks{list-style:none;margin-top:20px;display:grid;gap:9px}
+.checks li{display:flex;gap:11px;font-size:15.5px}
+.checks li::before{content:"✦";color:var(--kesar);flex:none;transform:translateY(1px)}
+
+/* ————— LA VITRINE À MITHAI — élément signature ————— */
+.case-sec{background:
+  radial-gradient(1200px 400px at 50% -80px,rgba(232,148,12,.10),transparent 60%),
+  linear-gradient(180deg,var(--creme) 0%,#F7EDDA 100%)}
+.case-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.case{
+  position:relative;border-radius:26px 26px 10px 10px;
+  border:1px solid rgba(120,140,150,.35);
+  background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.18) 30%,rgba(236,242,244,.20));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 26px 60px rgba(43,36,25,.16);
+  padding:30px 0 0;overflow:hidden;
+}
+.case::before{ /* reflet du verre */
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:5;
+  background:
+    linear-gradient(115deg,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 24%),
+    linear-gradient(115deg,transparent 55%,rgba(255,255,255,.32) 60%,transparent 68%);
+  border-radius:inherit;
+}
+.case-label{
+  position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:6;
+  background:var(--pistache-fonce);color:var(--creme);font-size:11px;letter-spacing:.2em;
+  padding:5px 16px;border-radius:20px;text-transform:lowercase;white-space:nowrap;
+}
+.shelf{
+  display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;
+  padding:34px 30px 30px;scrollbar-width:thin;scrollbar-color:var(--kesar) transparent;
+}
+.shelf::-webkit-scrollbar{height:8px}
+.shelf::-webkit-scrollbar-thumb{background:var(--kesar);border-radius:8px}
+.sweet{scroll-snap-align:start;flex:0 0 218px;text-align:center;position:relative}
+.tray{
+  height:150px;border-radius:12px;position:relative;overflow:hidden;
+  box-shadow:inset 0 -14px 20px rgba(94,64,30,.28),0 10px 18px rgba(43,36,25,.18);
+  border:1px solid rgba(94,64,30,.25);
+}
+.tray::after{content:"";position:absolute;left:8%;right:8%;bottom:8px;height:9px;background:rgba(94,64,30,.35);border-radius:50%;filter:blur(5px)}
+.sweet h3{font-size:21px;margin-top:14px;font-weight:520}
+.sweet p{font-size:12.5px;color:var(--encre-60);line-height:1.45;margin-top:2px}
+.tag{
+  position:absolute;top:10px;right:10px;transform:rotate(3deg);z-index:2;
+  background:var(--creme);border:1px dashed var(--kesar-fonce);border-radius:8px;
+  font:700 11px var(--f-body);color:var(--kesar-fonce);padding:4px 8px;letter-spacing:.04em;
+  box-shadow:0 3px 8px rgba(43,36,25,.15);
+}
+/* friandises stylisées — dégradés propres à chaque douceur */
+.tr-laddu{background:radial-gradient(circle at 32% 30%,#FFD98A 0 16%,transparent 17%),radial-gradient(circle at 68% 34%,#F8C765 0 17%,transparent 18%),radial-gradient(circle at 50% 66%,#F0B44A 0 19%,transparent 20%),linear-gradient(160deg,#FCE3B0,#E8A23C)}
+.tr-barfi{background:linear-gradient(150deg,#FFF9EC 46%,#F3E4C2 47% 52%,#EAD5A6 53%),radial-gradient(circle at 80% 20%,#CDE0BC 0 5%,transparent 6%),#F7ECD3}
+.tr-kaju{background:linear-gradient(135deg,#F4E7C8 0 60%,#E9D6A8 61%),repeating-linear-gradient(45deg,transparent 0 26px,rgba(200,154,75,.35) 26px 27px)}
+.tr-jamun{background:radial-gradient(circle at 35% 38%,#7A3B22 0 26%,transparent 27%),radial-gradient(circle at 67% 60%,#8A4527 0 24%,transparent 25%),linear-gradient(160deg,#E8B25C,#C77E2C)}
+.tr-jalebi{background:repeating-conic-gradient(from 0deg at 50% 50%,#F6A319 0 14deg,#E88805 14deg 28deg),radial-gradient(circle at 50% 50%,transparent 0 30%,rgba(255,255,255,.25) 31%)}
+.tr-rasmalai{background:radial-gradient(ellipse at 50% 55%,#FFFDF5 0 34%,transparent 35%),linear-gradient(160deg,#FDF3D8,#F2DCA4);}
+.tr-rose{background:linear-gradient(150deg,#F9DEE4 48%,#EFB9C4 49%),radial-gradient(circle at 24% 26%,#B9CDA6 0 4%,transparent 5%),radial-gradient(circle at 76% 70%,#B9CDA6 0 4%,transparent 5%),#F5CFD7}
+.tr-milk{background:linear-gradient(180deg,#FBEFD4 0 40%,#EDCF95 60%,#D9A85B),radial-gradient(circle at 70% 24%,rgba(255,255,255,.7) 0 8%,transparent 9%)}
+.tr-pista{background:linear-gradient(150deg,#E4EED7 46%,#BBD1A3 47%),radial-gradient(circle at 30% 60%,#8FAF7A 0 5%,transparent 6%),radial-gradient(circle at 70% 30%,#8FAF7A 0 4%,transparent 5%)}
+.rail{ /* rail bois + laiton de la vitrine */
+  height:26px;background:
+    linear-gradient(180deg,var(--laiton) 0 3px,transparent 3px),
+    linear-gradient(180deg,var(--bois-2),var(--bois));
+  border-radius:0 0 10px 10px;position:relative;z-index:4;
+}
+.case-foot{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:26px}
+.drag-hint{font-size:12.5px;color:var(--encre-60);letter-spacing:.08em}
+
+/* ————— aperçu menu texte-d'abord (pattern Amrit signature plates) ————— */
+.teaser{display:grid;grid-template-columns:repeat(2,1fr);gap:6px clamp(30px,5vw,80px)}
+.trow{display:flex;align-items:baseline;gap:10px;padding:13px 2px;border-bottom:1px solid var(--ligne)}
+.trow b{font-family:var(--f-display);font-weight:520;font-size:19px;text-transform:lowercase;white-space:nowrap}
+.trow i{font-style:normal;font-size:12.5px;color:var(--encre-60)}
+.trow .dots{flex:1;border-bottom:2px dotted rgba(63,90,56,.35);transform:translateY(-4px)}
+.trow .p{font-weight:600;color:var(--pistache-fonce);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}
+
+/* ————— ruban 30 ans ————— */
+.ribbon-sec{background:var(--pistache-fonce);color:var(--creme)}
+.ribbon-sec .eyebrow{color:#CFE0BF}.ribbon-sec .eyebrow::before{background:var(--kesar)}
+.ribbon-sec h2{color:var(--creme)}
+.ribbon{display:flex;gap:0;overflow-x:auto;margin-top:44px;padding-bottom:10px;scrollbar-width:thin;scrollbar-color:var(--kesar) transparent}
+.mile{flex:1 0 230px;position:relative;padding:26px 22px 4px 0}
+.mile::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:rgba(251,245,233,.28)}
+.mile::after{content:"";position:absolute;top:-6px;left:0;width:15px;height:15px;border-radius:50%;background:var(--kesar);box-shadow:0 0 0 5px rgba(232,148,12,.25)}
+.mile .yr{font-family:var(--f-display);font-size:34px;font-weight:540;line-height:1;color:#FFD9A0}
+.mile p{font-size:14px;color:rgba(251,245,233,.85);margin-top:8px;max-width:26ch}
+.mile:last-child::after{background:var(--rose)}
+
+/* ————— marquee d'avis ————— */
+.marq-sec{padding:0;background:var(--rose-pale);border-top:1px solid rgba(168,74,97,.18);border-bottom:1px solid rgba(168,74,97,.18)}
+.marquee{overflow:hidden;position:relative}
+.marq-track{display:flex;gap:56px;width:max-content;padding:26px 0;animation:marq 46s linear infinite}
+.marquee:hover .marq-track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.quote{display:flex;align-items:center;gap:14px;white-space:nowrap}
+.quote .stars{color:var(--kesar);letter-spacing:2px;font-size:13px}
+.quote b{font-family:var(--f-display);font-weight:480;font-size:21px;text-transform:lowercase;color:var(--rose-fonce)}
+.quote span{font-size:11.5px;letter-spacing:.1em;color:var(--encre-60);text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){
+  .marq-track{animation:none;flex-wrap:wrap;width:auto;padding-left:var(--pad);padding-right:var(--pad)}
+  .quote{white-space:normal}
+  html{scroll-behavior:auto}
+}
+
+/* ————— pages menu / sucreries / 30 ans / contact ————— */
+main [data-page]{display:none}
+main [data-page].on{display:block}
+.page-hero{padding:clamp(50px,7vw,84px) 0 clamp(28px,4vw,44px)}
+.page-hero .lede{margin-top:16px}
+.menu-note{background:#FFF3DD;border:1px dashed #D89234;border-radius:12px;padding:12px 16px;font-size:13.5px;margin:26px 0 8px;color:#7a4a08}
+.mcat{padding:34px 0 6px}
+.mcat h2{font-size:clamp(26px,3vw,36px);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.mcat h2 small{font-family:var(--f-body);font-size:12px;letter-spacing:.16em;color:var(--kesar-fonce);font-weight:600}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:2px clamp(30px,4vw,64px);margin-top:14px}
+.mi{padding:15px 0;border-bottom:1px solid var(--ligne)}
+.mi-top{display:flex;align-items:baseline;gap:10px}
+.mi-top b{font-weight:600;font-size:16.5px}
+.mi-top .dots{flex:1;border-bottom:2px dotted rgba(63,90,56,.3);transform:translateY(-4px);min-width:24px}
+.mi-top .p{font-weight:600;color:var(--pistache-fonce);white-space:nowrap;font-size:14px}
+.mi-desc{font-size:13.5px;color:var(--encre-60);margin-top:4px;line-height:1.5}
+.mi.has-ph{display:grid;grid-template-columns:62px 1fr;gap:14px;align-items:center}
+.mi-ph{width:62px;height:62px;border-radius:12px;flex:none;overflow:hidden;position:relative;background:linear-gradient(150deg,var(--creme-2),#E9DCBC);box-shadow:inset 0 0 0 1px rgba(43,36,25,.07)}
+.mi-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tray{position:relative;overflow:hidden}
+.tray-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.veg-dot{display:inline-block;width:9px;height:9px;border:1.5px solid var(--pistache-fonce);border-radius:2px;position:relative;margin-right:7px;flex:none;transform:translateY(.5px)}
+.veg-dot::after{content:"";position:absolute;inset:1.5px;border-radius:50%;background:var(--pistache-fonce)}
+.hot{color:var(--rose-fonce);font-size:11px;letter-spacing:.06em;font-weight:700}
+
+.gift{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.gcard{background:#fff;border:1px solid var(--ligne);border-radius:18px;padding:26px;position:relative;box-shadow:0 14px 34px rgba(43,36,25,.08)}
+.gcard.mid{border-color:var(--kesar);box-shadow:0 18px 40px rgba(232,148,12,.18)}
+.gcard .sz{font-family:var(--f-display);font-size:30px;font-weight:540;text-transform:lowercase}
+.gcard .wt{font-size:12px;letter-spacing:.14em;color:var(--kesar-fonce);font-weight:700;text-transform:uppercase}
+.gcard ul{list-style:none;margin:14px 0 18px;display:grid;gap:7px;font-size:14px;color:var(--encre-60)}
+.gcard ul li::before{content:"— "}
+.fest{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.fest span{background:var(--creme-2);border:1px solid var(--ligne);border-radius:20px;padding:6px 14px;font-size:13px;font-weight:600;color:var(--pistache-fonce)}
+
+.story-quote{
+  margin:40px 0;padding:30px 34px;background:#fff;border-left:5px solid var(--rose-fonce);
+  border-radius:0 16px 16px 0;box-shadow:0 14px 34px rgba(43,36,25,.08);
+}
+.story-quote p{font-family:var(--f-display);font-size:clamp(20px,2.4vw,27px);font-weight:460;line-height:1.35}
+.story-quote footer{margin-top:12px;font-size:13px;color:var(--encre-60)}
+
+.hours-tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(43,36,25,.08)}
+.hours-tbl td{padding:13px 20px;border-bottom:1px solid var(--ligne);font-size:15px}
+.hours-tbl tr:last-child td{border-bottom:0}
+.hours-tbl td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--pistache-fonce)}
+.hours-tbl tr.closed td{background:var(--rose-pale);color:var(--rose-fonce);font-weight:700}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,60px);align-items:start}
+.ccard{background:#fff;border:1px solid var(--ligne);border-radius:18px;padding:26px;box-shadow:0 14px 34px rgba(43,36,25,.08);margin-bottom:18px}
+.ccard h3{font-size:22px;margin-bottom:8px}
+.ccard a.big{font-family:var(--f-display);font-size:clamp(22px,2.6vw,30px);font-weight:520;text-decoration:none;text-transform:lowercase}
+
+/* ————— bande finale + footer ————— */
+.cta-band{background:linear-gradient(120deg,var(--kesar) 0%,#F0A62E 55%,var(--kesar-fonce) 130%);color:#fff;text-align:center}
+.cta-band h2{color:#fff}
+.cta-band .lede{color:rgba(255,255,255,.9);margin:14px auto 26px}
+footer.site{background:var(--pistache-fonce);color:var(--creme);padding:64px 0 30px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
+footer.site h4{font-family:var(--f-body);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#CFE0BF;margin-bottom:14px;font-weight:700}
+footer.site a{color:var(--creme);text-decoration:none;opacity:.92}
+footer.site a:hover{opacity:1;color:#FFD9A0}
+footer.site ul{list-style:none;display:grid;gap:8px;font-size:14.5px}
+.fbrand{font-family:var(--f-display);font-size:30px;font-weight:520;text-transform:lowercase}
+.fhours{font-size:14px;display:grid;gap:5px}
+.fhours b{color:#FFD9A0}
+.fhours .fclosed{color:#F2C6CF;font-weight:700}
+.fbase{margin-top:44px;padding-top:20px;border-top:1px solid rgba(251,245,233,.2);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:rgba(251,245,233,.75)}
+.big-word{font-family:var(--f-display);font-weight:500;text-transform:lowercase;font-size:clamp(56px,11vw,150px);line-height:.9;color:rgba(251,245,233,.12);margin-top:34px;user-select:none}
+
+/* ————— responsive ————— */
+@media (max-width:960px){
+  .split,.contact-grid{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .gift{grid-template-columns:1fr}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);border-bottom:1px solid var(--ligne);flex-direction:column;padding:16px var(--pad);gap:4px}
+  nav.main.open{display:flex}
+  nav.main a{padding:11px 4px;font-size:17px}
+  .burger{display:block}
+  .hdr-cta .btn-ghost{display:none}
+}
+@media (max-width:720px){
+  .teaser,.mgrid{grid-template-columns:1fr}
+  .hero{min-height:80vh}
+  .hero::after{background:linear-gradient(180deg,var(--creme) 22%,rgba(251,245,233,.9) 55%,rgba(251,245,233,.35))}
+  .photo-duo{grid-template-columns:1fr}
+  .photo-duo .ph:last-child{transform:none}
+  .fgrid{grid-template-columns:1fr}
+  .topbar .wrap{flex-direction:column;gap:4px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- barre utilitaire : le mardi fermé, dit franchement, partout -->
+<div class="topbar">
+  <div class="wrap">
+    <div><span data-i18n="top_open">ouvert mer – lun · 11 h à 22 h 30</span> · <b data-i18n="top_closed">fermé le mardi</b></div>
+    <div style="display:flex;gap:16px;align-items:center">
+      <a href="tel:+15142730407" style="color:var(--creme);text-decoration:none;font-weight:600">514 273-0407</a>
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" data-setlang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#/" data-nav>malhi sweets<small data-i18n="brand_sub">restaurant · sucreries · 1996</small></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mainnav" data-burger>menu</button>
+    <nav class="main" id="mainnav" aria-label="Navigation principale">
+      <a href="#/" data-nav data-i18n="nav_home">accueil</a>
+      <a href="#/menu" data-nav data-i18n="nav_menu">menu du restaurant</a>
+      <a href="#/sucreries" data-nav data-i18n="nav_sweets">sucreries &amp; boîtes-cadeaux</a>
+      <a href="#/30-ans" data-nav data-i18n="nav_years">nos 30 ans</a>
+      <a href="#/contact" data-nav data-i18n="nav_contact">contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-ghost" href="#/sucreries" data-nav data-i18n="cta_sweets">sucreries</a>
+      <div class="drop" data-drop>
+        <button class="btn btn-kesar" type="button" aria-expanded="false" aria-haspopup="menu">
+          <span data-i18n="cta_order">commander</span><span class="caret" aria-hidden="true"></span>
+        </button>
+        <div class="drop-menu" role="menu" aria-label="Choisir une plateforme">
+          <p data-i18n="pick_platform">choisir une plateforme</p>
+          <a role="menuitem" href="https://www.ubereats.com/ca/store/malhi-restaurant/xgs4VpYxTEigfZ6CnDOpLg" target="_blank" rel="noopener">
+            <span class="plat uber">UE</span> Uber&nbsp;Eats <small data-i18n="delivery">livraison</small>
+          </a>
+          <a role="menuitem" href="https://www.skipthedishes.com/malhi-sweets" target="_blank" rel="noopener">
+            <span class="plat skip">SD</span> SkipTheDishes <small data-i18n="delivery">livraison</small>
+          </a>
+          <a role="menuitem" href="tel:+15142730407">
+            <span class="plat tel">☎</span> <span data-i18n="takeout_tel">à emporter — appelez-nous</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ══════════════════════════ ACCUEIL ══════════════════════════ -->
+<div data-page="/" class="on">
+
+  <section class="hero" aria-label="Malhi Sweets — 30 ans">
+    <div class="ph hero-photo" data-tint="creme">
+      <!-- Idéal : nouvelle photo du comptoir de sucreries. Repli actuel : intérieur du resto (ancien site). -->
+      <img src="https://menu-images-static.skipthedishes.com/images/resized/large-e84fa19f321d19856ac5.jpg" alt="Malhi Sweets — la maison" loading="eager"
+           onload="phOk(this)"
+           onerror="this.onerror=function(){phFail(this)};this.src='https://malhisweets.ca/images/Restaurant%20Interior.jpg'">
+      <div class="ph-fill"><b data-i18n="hero_ph">malhi sweets · 880, rue jarry ouest</b><span data-i18n="hero_credit">photo : notre fiche SkipTheDishes</span></div>
+    </div>
+    <div class="wrap">
+      <div class="stack">
+        <span class="eyebrow">parc-extension, montréal</span>
+        <h1 class="display-xl" data-i18n="hero_1">trente ans</h1>
+        <span class="eyebrow vert">depuis 1996</span>
+        <div class="display-xl" data-i18n="hero_2">de douceur</div>
+      </div>
+      <p class="lede" data-i18n="hero_lede">Restaurant punjabi et comptoir de mithai, au coin de la rue Jarry Ouest depuis 1996. Les currys mijotent en cuisine ; les sucreries attendent derrière la vitre.</p>
+      <div class="hero-ctas">
+        <div class="drop" data-drop>
+          <button class="btn btn-kesar" type="button" aria-expanded="false" aria-haspopup="menu">
+            <span data-i18n="cta_order">commander</span><span class="caret" aria-hidden="true"></span>
+          </button>
+          <div class="drop-menu" role="menu" aria-label="Choisir une plateforme">
+            <p data-i18n="pick_platform">choisir une plateforme</p>
+            <a role="menuitem" href="https://www.ubereats.com/ca/store/malhi-restaurant/xgs4VpYxTEigfZ6CnDOpLg" target="_blank" rel="noopener"><span class="plat uber">UE</span> Uber&nbsp;Eats <small data-i18n="delivery">livraison</small></a>
+            <a role="menuitem" href="https://www.skipthedishes.com/malhi-sweets" target="_blank" rel="noopener"><span class="plat skip">SD</span> SkipTheDishes <small data-i18n="delivery">livraison</small></a>
+            <a role="menuitem" href="tel:+15142730407"><span class="plat tel">☎</span> <span data-i18n="takeout_tel">à emporter — appelez-nous</span></a>
+          </div>
+        </div>
+        <a class="btn btn-ghost" href="#/sucreries" data-nav data-i18n="cta_giftbox">boîtes-cadeaux</a>
+      </div>
+      <div class="badge" aria-label="Note Google 4,3 sur 5, 1 094 avis">
+        <span class="g" aria-hidden="true">G</span>
+        <div>
+          <div class="stars" aria-hidden="true">★★★★<span style="opacity:.35">★</span></div>
+          <div class="src" data-i18n="badge_src">selon 1 094 avis Google</div>
+        </div>
+        <div class="note">4,3<span>/5</span></div>
+      </div>
+      <p class="hero-hours"><span data-i18n="top_open">ouvert mer – lun · 11 h à 22 h 30</span> · <b data-i18n="top_closed">fermé le mardi</b></p>
+    </div>
+  </section>
+
+  <!-- bande éditoriale 1 : le lieu -->
+  <section class="band-rose">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow rose">880, rue jarry ouest</span>
+        <h2 class="display-l" data-i18n="place_h">le comptoir de parc-ex</h2>
+        <p class="lede" style="margin-top:18px" data-i18n="place_p">Une salle familiale, un tandoor qui ronfle, et une vitrine de sucreries faites maison. On vient pour un thali du midi, on repart avec une demi-livre de barfi.</p>
+        <ul class="checks">
+          <li data-i18n="place_c1">cuisine punjabi mijotée sur place, depuis 1996</li>
+          <li data-i18n="place_c2">mithai frais au lait — vendus à la livre</li>
+          <li data-i18n="place_c3">salle à manger, à emporter et livraison</li>
+        </ul>
+      </div>
+      <div class="photo-duo">
+        <div class="ph" style="aspect-ratio:3/4" data-tint="pistache">
+          <img src="https://malhisweets.ca/images/1.%20Restaurant%20Door.jpg" alt="La porte du restaurant sur Jarry Ouest" loading="lazy" onload="phOk(this)" onerror="phFail(this)">
+          <div class="ph-fill"><b data-i18n="ph_door">photo : la porte, rue jarry</b><span>Restaurant Door.jpg — malhisweets.ca</span></div>
+        </div>
+        <div class="ph" style="aspect-ratio:3/4" data-tint="kesar">
+          <img src="https://malhisweets.ca/images/Thali.jpg" alt="Thali maison" loading="lazy" onload="phOk(this)" onerror="phFail(this)">
+          <div class="ph-fill"><b data-i18n="ph_thali">photo : le thali</b><span>Thali.jpg — malhisweets.ca</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LA VITRINE À MITHAI — élément signature ═══ -->
+  <section class="case-sec" id="vitrine">
+    <div class="wrap">
+      <div class="case-head">
+        <div>
+          <span class="eyebrow">à la livre · by the pound</span>
+          <h2 class="display-l" data-i18n="case_h">la vitrine à mithai</h2>
+          <p class="lede" style="margin-top:14px" data-i18n="case_p">Sucreries au lait faites maison, pesées au comptoir comme au premier jour. Sélection du moment — la liste exacte change avec la saison.</p>
+        </div>
+        <span class="small" style="color:var(--kesar-fonce);letter-spacing:.14em;text-transform:uppercase;font-weight:600;white-space:nowrap" data-i18n="case_lb">pesées à la livre, au comptoir</span>
+      </div>
+
+      <div class="case">
+        <span class="case-label" data-i18n="case_tag">— fait maison, pesé devant vous —</span>
+        <div class="shelf" tabindex="0" aria-label="Vitrine des sucreries — défiler horizontalement">
+          <article class="sweet">
+            <div class="tray tr-laddu"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Besan%20laddu%20photo.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>laddu besan</h3><p data-i18n="sw_laddu">pois chiches rôtis, ghee, cardamome</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-jamun"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bowl%20of%20Gulab%20Jamun.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>gulab jamun</h3><p data-i18n="sw_jamun">beignets de lait au sirop — aussi au menu desserts</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-barfi"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Khoya%20Barfi.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>barfi nature</h3><p data-i18n="sw_barfi">khoya réduit lentement, pistache concassée</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-jalebi"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi%20-%20Closeup%20View%20of%20Jalebis.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>jalebi</h3><p data-i18n="sw_jalebi">spirales croustillantes, sirop au safran</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-rasmalai"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ras%20Malai%202.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>rasmalai</h3><p data-i18n="sw_rasmalai">paneer poché, lait réduit à la cardamome</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-kaju"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaju%20katli%2C%20photographed%20in%20West%20Bengal%2C%20India%2C%20February%2010%2C%202024.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>kaju barfi</h3><p data-i18n="sw_kaju">cajou finement moulu, losanges classiques</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-rose"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rose%20Coconut%20Burfi%20Recipe%20An%20Easy%20Dessert%20Recipe%20By%20Sonia%20Goyal.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>barfi à la rose</h3><p data-i18n="sw_rose">à l'eau de rose — celle qui a donné sa palette au site</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-milk"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kalakand%20of%20Salem.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>milk cake</h3><p data-i18n="sw_milk">lait caramélisé, cœur fondant</p>
+          </article>
+          <article class="sweet">
+            <div class="tray tr-pista"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20Burfi%20Sweet.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div>
+            <h3>barfi à la noix de coco</h3><p data-i18n="sw_pista">noix de coco fraîche et lait réduit</p>
+          </article>
+        </div>
+        <div class="rail" aria-hidden="true"></div>
+      </div>
+
+      <div class="case-foot">
+        <span class="drag-hint" data-i18n="case_drag">faites glisser la vitrine →</span>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-kesar" href="#/sucreries" data-nav data-i18n="cta_giftbox_long">commander une boîte-cadeau</a>
+          <a class="btn btn-ghost" href="tel:+15142730407" data-i18n="cta_call">appeler le comptoir</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- aperçu menu — texte d'abord (pattern Amrit) -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow vert" data-i18n="teaser_eb">de la cuisine, midi et soir</span>
+      <h2 class="display-l" data-i18n="teaser_h">les classiques de la maison</h2>
+      <div class="teaser" style="margin-top:36px">
+        <div class="trow"><b data-fr="aloo tikki" data-en="aloo tikki">aloo tikki</b><i data-i18n="tz1">galettes de pommes de terre, sauce methi</i><span class="dots"></span><span class="p">6 $</span></div>
+        <div class="trow"><b data-fr="channa samosa" data-en="channa samosa">channa samosa</b><i data-i18n="tz2">l'assiette, pois chiches &amp; yogourt</i><span class="dots"></span><span class="p">6,50 $</span></div>
+        <div class="trow"><b data-fr="pakoras aux légumes" data-en="vegetable pakora">pakoras aux légumes</b><i data-i18n="tz3">épinards frais, farine de pois chiches</i><span class="dots"></span><span class="p">5 $</span></div>
+        <div class="trow"><b data-fr="poulet au beurre" data-en="butter chicken">poulet au beurre</b><i data-i18n="tz4">four d'argile, tomates &amp; methi</i><span class="dots"></span><span class="p">16 $</span></div>
+        <div class="trow"><b data-fr="cari de chèvre" data-en="goat curry">cari de chèvre</b><i data-i18n="tz5">la fierté du menu</i><span class="dots"></span><span class="p">16 $</span></div>
+        <div class="trow"><b data-fr="thali" data-en="thali">thali</b><i data-i18n="tz6">végé ou non — naan et salade compris</i><span class="dots"></span><span class="p">dès 13,50 $</span></div>
+        <div class="trow"><b data-fr="seekh kabab d'agneau" data-en="lamb seekh kabab">seekh kabab d'agneau</b><i data-i18n="tz7">haché, grillé — naan et salade compris</i><span class="dots"></span><span class="p">16 $</span></div>
+        <div class="trow"><b data-fr="naan à l'ail" data-en="garlic naan">naan à l'ail</b><i data-i18n="tz8">du tandoor, brûlant</i><span class="dots"></span><span class="p">3,50 $</span></div>
+      </div>
+      <p class="small" style="margin-top:18px"><span data-i18n="teaser_note">— prix de notre carte de livraison, juillet 2026.</span></p>
+      <div style="margin-top:26px"><a class="btn btn-ghost" href="#/menu" data-nav data-i18n="cta_fullmenu">voir le menu complet</a></div>
+    </div>
+  </section>
+
+  <!-- ruban 30 ans -->
+  <section class="ribbon-sec">
+    <div class="wrap">
+      <span class="eyebrow">1996 → 2026</span>
+      <h2 class="display-l" data-i18n="rib_h">trente ans, quatre repères</h2>
+      <div class="ribbon">
+        <div class="mile"><div class="yr">1996</div><p data-i18n="rib_1">Ouverture au 880, rue Jarry Ouest — la cuisine et le comptoir sous le même toit.</p></div>
+        <div class="mile"><div class="yr">2010s</div><p><span data-i18n="rib_2">Les années 2010 — notre premier site web, musique d’accueil comprise.</span></p></div>
+        <div class="mile"><div class="yr">auj.</div><p><span data-i18n="rib_3">Livraison sur UberEats et SkipTheDishes — Parc-Ex aux quatre coins de l’île.</span></p></div>
+        <div class="mile"><div class="yr">2026</div><p data-i18n="rib_4">Trente ans. Merci Montréal — la vitrine, elle, n'a pas bougé.</p></div>
+      </div>
+      <div style="margin-top:30px"><a class="btn btn-creme" href="#/30-ans" data-nav data-i18n="cta_story">lire notre histoire</a></div>
+    </div>
+  </section>
+
+  <!-- marquee d'avis -->
+  <section class="marq-sec" aria-label="Ce que les clients disent">
+    <div class="marquee">
+      <div class="marq-track" data-marq>
+        <span class="quote"><span class="stars">★★★★★</span><b>“they don't even come close”</b><span>tripadvisor</span></span>
+        <span class="quote"><span class="stars">★★★★★</span><b>“the food is phenomenal. must try!!”</b><span>avis google · sirved</span></span>
+        <span class="quote"><span class="stars">★★★★☆</span><b data-i18n="mq3">4,3 ★ sur google — 1 094 avis</b><span>juillet 2026</span></span>
+        <span class="quote"><span class="stars">★★★★★</span><b>“the butter chicken was out of this world”</b><span>yellow pages</span></span>
+        <span class="quote"><span class="stars">★★★★★</span><b data-i18n="mq5">94 % recommandent</b><span>facebook · 76 avis</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- bande finale -->
+  <section class="cta-band">
+    <div class="wrap">
+      <span class="eyebrow" style="justify-content:center;color:#fff"><span data-i18n="band_eb">ce soir, c'est jarry ouest</span></span>
+      <h2 class="display-l" data-i18n="band_h">la table est mise depuis 1996</h2>
+      <p class="lede" data-i18n="band_p">Passez au comptoir, appelez pour emporter, ou faites-vous livrer.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn-creme" href="tel:+15142730407">514 273-0407</a>
+        <a class="btn btn-ghost" style="border-color:#fff;color:#fff" href="#/contact" data-nav data-i18n="cta_visit">nous trouver</a>
+      </div>
+      <p class="small" style="color:rgba(255,255,255,.85);margin-top:18px" data-i18n="band_tue">psst — on est fermé le mardi.</p>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════ MENU DU RESTAURANT ══════════════════════════ -->
+<div data-page="/menu">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">menu · parc-extension</span>
+      <h1 class="display-l" data-i18n="menu_h">le menu de la maison</h1>
+      <p class="lede" data-i18n="menu_lede">Cuisine punjabi maison — entrées frites à la minute, caris mijotés, pains du tandoor. Le carré vert signale les plats végétariens.</p>
+      <div class="menu-note"><span data-i18n="menu_note">Prix de notre carte de livraison (juillet 2026) — en salle et au comptoir, ils peuvent différer légèrement. Sans noix ou moins épicé : demandez-nous.</span></div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="mcat">
+      <h2>entrées <small>appetizers</small></h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Papadam (2 mcx / pcs)</b><span class="dots"></span><span class="p">2 $</span></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Soupe aux lentilles · Lentil Soup</b><span class="dots"></span><span class="p">4,50 $</span></div></div>
+        <div class="mi"><div class="mi-top"><b>Pakoras au poulet (poitrine) · Chicken Pakora</b><span class="dots"></span><span class="p">7 $</span></div><p class="mi-desc" data-fr="Poitrine marinée au yogourt, safran et épices indiennes, enrobée de farine de pois chiches et frite." data-en="Chicken breast marinated in yogurt, saffron and Indian spices, coated in chickpea flour and deep-fried.">Poitrine marinée au yogourt, safran et épices indiennes, enrobée de farine de pois chiches et frite.</p></div>
+        <div class="mi"><div class="mi-top"><b>Pakoras au poisson · Fish Pakora</b><span class="dots"></span><span class="p" data-fr="selon arrivage" data-en="market price">selon arrivage</span></div><p class="mi-desc" data-fr="Le plus commandé en livraison." data-en="Our most-ordered item on delivery.">Le plus commandé en livraison.</p></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Samosas aux légumes · Vegetable Samosa (2)</b><span class="dots"></span><span class="p">3 $</span></div><p class="mi-desc" data-fr="Légumes, pois verts, yogourt et épices indiennes." data-en="Vegetables, green peas, yogurt and Indian spices.">Légumes, pois verts, yogourt et épices indiennes.</p></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/7.%20Channa%20Samosa.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Channa samosa (assiette / plate)</b><span class="dots"></span><span class="p">6,50 $</span></div><p class="mi-desc" data-fr="Samosas nappés de pois chiches, pommes de terre, pois verts et yogourt." data-en="Samosas topped with chickpeas, potato, green peas and yogurt.">Samosas nappés de pois chiches, pommes de terre, pois verts et yogourt.</p></div></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/10.%20Vegetable%20Pakora.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Pakoras aux légumes · Vegetable Pakora</b><span class="dots"></span><span class="p">5 $</span></div><p class="mi-desc" data-fr="Oignons, pommes de terre et épinards frais, frits à la farine de pois chiches." data-en="Onion, potato and fresh spinach fritters in chickpea flour.">Oignons, pommes de terre et épinards frais, frits à la farine de pois chiches.</p></div></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/6.%20Aloo%20Tikki.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Aloo tikki (2)</b><span class="dots"></span><span class="p">6 $</span></div><p class="mi-desc" data-fr="Galettes de purée de pommes de terre à la coriandre, servies avec sauce methi et yogourt." data-en="Mashed-potato patties with coriander, served with methi sauce and yogurt.">Galettes de purée de pommes de terre à la coriandre, servies avec sauce methi et yogourt.</p></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Malhi Special Roll (2)</b><span class="dots"></span><span class="p">3 $</span></div><p class="mi-desc" data-fr="Pommes de terre, légumes et vermicelles — la bouchée maison." data-en="Potato, vegetables and vermicelli — the house bite.">Pommes de terre, légumes et vermicelles — la bouchée maison.</p></div>
+        <div class="mi"><div class="mi-top"><b>Soupe mulligatawny · Mulligatawny Soup</b><span class="dots"></span><span class="p">5,50 $</span></div><p class="mi-desc" data-fr="Soupe de poulet aux épices." data-en="Spiced chicken soup.">Soupe de poulet aux épices.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>chèvre <small>goat</small></h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><b>Cari de chèvre · Goat Curry</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Chèvre mijotée avec oignons frais, tomates, gingembre, ail et épices indiennes." data-en="Goat simmered with fresh onion, tomatoes, ginger, garlic and Indian spices.">Chèvre mijotée avec oignons frais, tomates, gingembre, ail et épices indiennes.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>agneau (désossé) <small>lamb, boneless</small></h2>
+      <div class="mgrid">
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://menu-images-static.skipthedishes.com/images/resized/item-22a4208acf62ddacaa66.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><b>Seekh kabab d'agneau (avec naan) · Lamb Seekh Kabab</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Agneau haché grillé, servi avec naan, salade et chutney piquant." data-en="Grilled minced lamb served with naan, salad and spicy chutney.">Agneau haché grillé, servi avec naan, salade et chutney piquant.</p></div></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/9.%20Lamb%20Curry.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><b>Cari d'agneau · Lamb Curry</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Oignons, tomates fraîches, gingembre, ail et épices indiennes." data-en="Fresh onion, tomatoes, ginger, garlic and Indian spices.">Oignons, tomates fraîches, gingembre, ail et épices indiennes.</p></div></div>
+        <div class="mi"><div class="mi-top"><b>Biryani à l'agneau · Lamb Biryani</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Riz parfumé, agneau, oignons et tomates." data-en="Fragrant rice with lamb, onion and tomatoes.">Riz parfumé, agneau, oignons et tomates.</p></div>
+        <div class="mi"><div class="mi-top"><b>Korma à l'agneau · Lamb Korma</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Tomates fraîches, crème 35 %, gingembre et ail." data-en="Fresh tomatoes, 35% cream, ginger and garlic.">Tomates fraîches, crème 35 %, gingembre et ail.</p></div>
+        <div class="mi"><div class="mi-top"><b>Agneau aux épinards · Lamb Saag</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Agneau, épinards et épices indiennes." data-en="Lamb with spinach and Indian spices.">Agneau, épinards et épices indiennes.</p></div>
+        <div class="mi"><div class="mi-top"><b>Vindaloo à l'agneau · Lamb Vindaloo</b> <span class="hot">piquant</span><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Agneau et pommes de terre, sauce vive." data-en="Lamb and potatoes in a lively sauce.">Agneau et pommes de terre, sauce vive.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>poulet (désossé) <small>chicken, boneless</small></h2>
+      <div class="mgrid">
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://menu-images-static.skipthedishes.com/images/resized/item-528351014979f237a2a0.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><b>Poulet au beurre (poitrine) · Butter Chicken</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Poitrine cuite au four d'argile, sauce tomate à la crème 35 %, ail, gingembre et feuilles de methi (fenugrec)." data-en="Clay-oven chicken breast in a fresh tomato sauce with 35% cream, garlic, ginger and methi (fenugreek) leaves.">Poitrine cuite au four d'argile, sauce tomate à la crème 35 %, ail, gingembre et feuilles de methi (fenugrec).</p></div></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/4.%20Chicken%20Tikka%20Masala.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><b>Poulet tikka masala (poitrine) · Chicken Tikka Masala</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Poitrine désossée en cari crémeux, poivrons, oignons frais, gingembre et ail." data-en="Boneless breast in a creamy curry with bell pepper, fresh onion, ginger and garlic.">Poitrine désossée en cari crémeux, poivrons, oignons frais, gingembre et ail.</p></div></div>
+        <div class="mi"><div class="mi-top"><b>Poulet tikka (poitrine) · Chicken Tikka</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Mariné au yogourt, safran, poivrons et oignons, grillé au four d'argile." data-en="Marinated in yogurt, saffron, peppers and onion, grilled in the clay oven.">Mariné au yogourt, safran, poivrons et oignons, grillé au four d'argile.</p></div>
+        <div class="mi"><div class="mi-top"><b>Seekh kabab de poulet (avec naan) · Chicken Seekh Kabab</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Poitrine hachée aux épices indiennes." data-en="Minced chicken breast with Indian spices.">Poitrine hachée aux épices indiennes.</p></div>
+        <div class="mi"><div class="mi-top"><b>Cari de poulet · Chicken Curry</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Oignons, tomates fraîches, gingembre, ail et épices." data-en="Onion, fresh tomatoes, ginger, garlic and spices.">Oignons, tomates fraîches, gingembre, ail et épices.</p></div>
+        <div class="mi"><div class="mi-top"><b>Poulet aux épinards · Chicken Saag</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Épinards, pommes de terre, oignons, ail et gingembre." data-en="Spinach, potatoes, onion, garlic and ginger.">Épinards, pommes de terre, oignons, ail et gingembre.</p></div>
+        <div class="mi"><div class="mi-top"><b>Biryani au poulet · Chicken Biryani</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Riz, tomates, oignons frais et coriandre." data-en="Rice, tomatoes, fresh onion and coriander.">Riz, tomates, oignons frais et coriandre.</p></div>
+        <div class="mi"><div class="mi-top"><b>Poulet chili (poitrine) · Chili Chicken</b> <span class="hot">piquant</span><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Poitrine frite, oignons, piments verts et sauce aigre-douce." data-en="Fried breast with onion, green chili and sweet-and-sour sauce.">Poitrine frite, oignons, piments verts et sauce aigre-douce.</p></div>
+        <div class="mi"><div class="mi-top"><b>Korma au poulet · Chicken Korma</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Tomates fraîches, crème 35 %, gingembre et ail." data-en="Fresh tomatoes, 35% cream, ginger and garlic.">Tomates fraîches, crème 35 %, gingembre et ail.</p></div>
+        <div class="mi"><div class="mi-top"><b>Vindaloo au poulet · Chicken Vindaloo</b> <span class="hot">piquant</span><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Pommes de terre, gingembre frais et ail." data-en="Potatoes, fresh ginger and garlic.">Pommes de terre, gingembre frais et ail.</p></div>
+        <div class="mi"><div class="mi-top"><b>Jalfrezi au poulet · Chicken Jalfrezi</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Oignons, piments verts, tomates, gingembre et ail." data-en="Onion, green pepper, tomatoes, ginger and garlic.">Oignons, piments verts, tomates, gingembre et ail.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>poulet tandoori (avec os) <small>chicken with bone</small></h2>
+      <div class="mgrid">
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://menu-images-static.skipthedishes.com/images/resized/item-d85abb1240047fe019cd.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><b>Poulet tandoori (entier) · Whole Tandoori Chicken</b><span class="dots"></span><span class="p">26 $</span></div><p class="mi-desc" data-fr="Mariné au yogourt, servi avec salade." data-en="Yogurt-marinated, served with salad.">Mariné au yogourt, servi avec salade.</p></div></div>
+        <div class="mi"><div class="mi-top"><b>Poulet tandoori (moitié) · Half Tandoori Chicken</b><span class="dots"></span><span class="p">13 $</span></div><p class="mi-desc" data-fr="Avec salade." data-en="With salad.">Avec salade.</p></div>
+        <div class="mi"><div class="mi-top"><b>Cuisse de poulet tandoori · Tandoori Chicken Leg</b><span class="dots"></span><span class="p">7 $</span></div><p class="mi-desc" data-fr="Avec salade." data-en="With salad.">Avec salade.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>bœuf (désossé) <small>beef, boneless</small></h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><b>Cari de bœuf · Beef Curry</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Oignons, tomates fraîches, gingembre, ail et épices." data-en="Onion, fresh tomatoes, ginger, garlic and spices.">Oignons, tomates fraîches, gingembre, ail et épices.</p></div>
+        <div class="mi"><div class="mi-top"><b>Bœuf aux épinards · Beef Saag</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Épinards, tomates fraîches, gingembre et ail." data-en="Spinach, fresh tomatoes, ginger and garlic.">Épinards, tomates fraîches, gingembre et ail.</p></div>
+        <div class="mi"><div class="mi-top"><b>Biryani au bœuf · Beef Biryani</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Riz, oignons, coriandre, tomates et ail." data-en="Rice, onion, coriander, tomatoes and garlic.">Riz, oignons, coriandre, tomates et ail.</p></div>
+        <div class="mi"><div class="mi-top"><b>Korma au bœuf · Beef Korma</b><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Tomates fraîches, crème 35 %, oignons et ail." data-en="Fresh tomatoes, 35% cream, onion and garlic.">Tomates fraîches, crème 35 %, oignons et ail.</p></div>
+        <div class="mi"><div class="mi-top"><b>Bœuf madrasi · Beef Madrasi</b> <span class="hot">très piquant</span><span class="dots"></span><span class="p">16 $</span></div><p class="mi-desc" data-fr="Plat épicé — gingembre frais, ail et épices indiennes." data-en="Hot and spicy — fresh ginger, garlic and Indian spices.">Plat épicé — gingembre frais, ail et épices indiennes.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>fruits de mer <small>seafood</small></h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><b>Biryani aux crevettes · Shrimp Biryani</b><span class="dots"></span><span class="p">16,50 $</span></div><p class="mi-desc" data-fr="Riz aux crevettes, tomates fraîches, gingembre et ail." data-en="Rice with shrimp, fresh tomatoes, ginger and garlic.">Riz aux crevettes, tomates fraîches, gingembre et ail.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>thalis</h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Thali végétarien · Veg Thali</b><span class="dots"></span><span class="p">13,50 $</span></div><p class="mi-desc" data-fr="Servi avec naan et salade." data-en="Served with naan and salad.">Servi avec naan et salade.</p></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/Thali.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><b>Thali non végétarien · Non-Veg Thali</b><span class="dots"></span><span class="p">14,50 $</span></div><p class="mi-desc" data-fr="Servi avec naan et salade." data-en="Served with naan and salad.">Servi avec naan et salade.</p></div></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>plats végétariens <small>vegetarian</small></h2>
+      <div class="mgrid">
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://menu-images-static.skipthedishes.com/images/resized/item-848209c59ade08bdd063.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Aubergine · Baingan</b><span class="dots"></span><span class="p">12,50 $</span></div><p class="mi-desc" data-fr="Aubergine, tomates, gingembre et ail frais." data-en="Eggplant with tomatoes, ginger and fresh garlic.">Aubergine, tomates, gingembre et ail frais.</p></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Aloo gobi</b><span class="dots"></span><span class="p">12,50 $</span></div><p class="mi-desc" data-fr="Chou-fleur et pommes de terre, tomates fraîches, gingembre et ail." data-en="Cauliflower and potatoes with fresh tomatoes, ginger and garlic.">Chou-fleur et pommes de terre, tomates fraîches, gingembre et ail.</p></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://menu-images-static.skipthedishes.com/images/resized/item-7745335100ea5df6d535.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Épinards · Saag</b><span class="dots"></span><span class="p">12,50 $</span></div><p class="mi-desc" data-fr="Épinards frais et brocoli à la moutarde, oignons, tomates, gingembre et ail." data-en="Fresh spinach and broccoli with mustard, onion, tomatoes, ginger and garlic.">Épinards frais et brocoli à la moutarde, oignons, tomates, gingembre et ail.</p></div></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://menu-images-static.skipthedishes.com/images/resized/item-c34ee2a512262e31df45.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Pois chiches · Channa Masala</b><span class="dots"></span><span class="p">10,50 $</span></div><p class="mi-desc" data-fr="Pois chiches, tomates fraîches, gingembre et ail." data-en="Chickpeas with fresh tomatoes, ginger and garlic.">Pois chiches, tomates fraîches, gingembre et ail.</p></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Dal makhani · Lentilles noires</b><span class="dots"></span><span class="p">10,50 $</span></div><p class="mi-desc" data-fr="Lentilles noires, beurre, crème 35 %, ail et gingembre frais." data-en="Black lentils with butter, 35% cream, fresh garlic and ginger.">Lentilles noires, beurre, crème 35 %, ail et gingembre frais.</p></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Fromage shahi · Shahi Paneer</b><span class="dots"></span><span class="p">12,50 $</span></div><p class="mi-desc" data-fr="Fromage fait maison, sauce tomate à la crème 35 % et safran." data-en="House-made cheese in a tomato sauce with 35% cream and saffron.">Fromage fait maison, sauce tomate à la crème 35 % et safran.</p></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Pois verts et fromage · Mattar Paneer</b><span class="dots"></span><span class="p">12,50 $</span></div><p class="mi-desc" data-fr="Pois verts, fromage maison, tomates fraîches et crème 35 %." data-en="Green peas, house-made cheese, fresh tomatoes and 35% cream.">Pois verts, fromage maison, tomates fraîches et crème 35 %.</p></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Korma aux légumes · Vegetable Korma</b><span class="dots"></span><span class="p">12,50 $</span></div><p class="mi-desc" data-fr="Légumes frais et crème 35 %." data-en="Fresh vegetables and 35% cream.">Légumes frais et crème 35 %.</p></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Navratan (légumes mélangés) · Mixed Vegetables</b><span class="dots"></span><span class="p">12,50 $</span></div><p class="mi-desc" data-fr="Légumes mélangés, tomates, ail et gingembre." data-en="Mixed vegetables with tomatoes, garlic and ginger.">Légumes mélangés, tomates, ail et gingembre.</p></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Biryani végétarien · Vegetable Biryani</b><span class="dots"></span><span class="p">14 $</span></div><p class="mi-desc" data-fr="Riz aux légumes frais, tomates, gingembre et ail." data-en="Rice with fresh mixed vegetables, tomatoes, ginger and garlic.">Riz aux légumes frais, tomates, gingembre et ail.</p></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>pains et accompagnements <small>breads &amp; sides</small></h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Naan nature (pain tandoori) · Plain Naan</b><span class="dots"></span><span class="p">2 $</span></div></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://menu-images-static.skipthedishes.com/images/resized/item-716d41fbc65a2a0589ff.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Naan à l'ail · Garlic Naan</b><span class="dots"></span><span class="p">3,50 $</span></div></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Naan aux épinards · Spinach Naan</b><span class="dots"></span><span class="p">5,50 $</span></div><p class="mi-desc" data-fr="Farci aux épinards." data-en="Stuffed with spinach.">Farci aux épinards.</p></div>
+        <div class="mi"><div class="mi-top"><b>Naan au poulet · Chicken Naan</b><span class="dots"></span><span class="p">6 $</span></div><p class="mi-desc" data-fr="Farci de poulet." data-en="Stuffed with chicken.">Farci de poulet.</p></div>
+        <div class="mi"><div class="mi-top"><b>Naan au bœuf haché · Keema Naan</b><span class="dots"></span><span class="p">6 $</span></div><p class="mi-desc" data-fr="Farci de bœuf haché." data-en="Stuffed with minced beef.">Farci de bœuf haché.</p></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/5.%20Onion%20Kulcha.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Kulcha à l'oignon · Onion Kulcha</b><span class="dots"></span><span class="p">5,50 $</span></div><p class="mi-desc" data-fr="Farci d'oignon." data-en="Stuffed with onion.">Farci d'oignon.</p></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Aloo paratha</b><span class="dots"></span><span class="p">5,50 $</span></div><p class="mi-desc" data-fr="Farci de pommes de terre." data-en="Stuffed with potato.">Farci de pommes de terre.</p></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/2%2C%20Basmati%20Rice.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Riz basmati frit · Basmati Fried Rice</b><span class="dots"></span><span class="p">4 $</span></div></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Raita</b><span class="dots"></span><span class="p">4 $</span></div></div>
+        <div class="mi has-ph"><div class="mi-ph"><img src="https://malhisweets.ca/images/Salad.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Salade (assiette) · Salad Plate</b><span class="dots"></span><span class="p">4 $</span></div></div></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Rouleau sandwich · Sandwich Roll</b><span class="dots"></span><span class="p">8 $</span></div></div>
+      </div>
+    </section>
+
+    <section class="mcat">
+      <h2>desserts</h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Gulab jamun (2 mcx / pcs)</b><span class="dots"></span><span class="p">2 $</span></div><p class="mi-desc"><a href="#/sucreries" data-nav data-fr="Et toute la vitrine à mithai, vendue à la livre →" data-en="Plus the whole mithai case, sold by the pound →">Et toute la vitrine à mithai, vendue à la livre →</a></p></div>
+      </div>
+    </section>
+
+    <section class="mcat" style="padding-bottom:70px">
+      <h2>boissons <small>drinks</small></h2>
+      <div class="mgrid">
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Lassi punjabi · Punjabi Lassi</b><span class="dots"></span><span class="p">3,50 $</span></div><p class="mi-desc"><span data-fr="Boisson au yogourt de la maison." data-en="House yogurt drink.">Boisson au yogourt de la maison.</span></p></div>
+        <div class="mi"><div class="mi-top"><span class="veg-dot" title="végétarien"></span><b>Boissons gazeuses · Soft Drinks</b><span class="dots"></span><span class="p">2,50 $</span></div></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ══════════════════════════ SUCRERIES & BOÎTES-CADEAUX ══════════════════════════ -->
+<div data-page="/sucreries">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow rose">sucreries · mithai</span>
+      <h1 class="display-l" data-i18n="sw_h">le comptoir sucré</h1>
+      <p class="lede" data-i18n="sw_lede">Mithai au lait faits maison — barfi, laddu, jalebi, rasmalai — pesés à la livre, emballés pour offrir. Pour les fêtes et les grandes commandes, appelez-nous quelques jours d'avance.</p>
+    </div>
+  </section>
+
+  <section class="case-sec" style="padding-top:10px">
+    <div class="wrap">
+      <div class="case">
+        <span class="case-label" data-i18n="case_tag">— fait maison, pesé devant vous —</span>
+        <div class="shelf" tabindex="0" aria-label="Vitrine des sucreries — défiler horizontalement">
+          <article class="sweet"><div class="tray tr-laddu"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Besan%20laddu%20photo.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>laddu besan</h3><p data-i18n="sw_laddu">pois chiches rôtis, ghee, cardamome</p></article>
+          <article class="sweet"><div class="tray tr-jamun"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bowl%20of%20Gulab%20Jamun.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>gulab jamun</h3><p data-i18n="sw_jamun">beignets de lait au sirop — aussi au menu desserts</p></article>
+          <article class="sweet"><div class="tray tr-barfi"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Khoya%20Barfi.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>barfi nature</h3><p data-i18n="sw_barfi">khoya réduit lentement, pistache concassée</p></article>
+          <article class="sweet"><div class="tray tr-jalebi"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jalebi%20-%20Closeup%20View%20of%20Jalebis.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>jalebi</h3><p data-i18n="sw_jalebi">spirales croustillantes, sirop au safran</p></article>
+          <article class="sweet"><div class="tray tr-rasmalai"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ras%20Malai%202.JPG?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>rasmalai</h3><p data-i18n="sw_rasmalai">paneer poché, lait réduit à la cardamome</p></article>
+          <article class="sweet"><div class="tray tr-kaju"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaju%20katli%2C%20photographed%20in%20West%20Bengal%2C%20India%2C%20February%2010%2C%202024.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>kaju barfi</h3><p data-i18n="sw_kaju">cajou finement moulu, losanges classiques</p></article>
+          <article class="sweet"><div class="tray tr-rose"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rose%20Coconut%20Burfi%20Recipe%20An%20Easy%20Dessert%20Recipe%20By%20Sonia%20Goyal.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>barfi à la rose</h3><p data-i18n="sw_rose">à l'eau de rose — celle qui a donné sa palette au site</p></article>
+          <article class="sweet"><div class="tray tr-milk"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kalakand%20of%20Salem.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>milk cake</h3><p data-i18n="sw_milk">lait caramélisé, cœur fondant</p></article>
+          <article class="sweet"><div class="tray tr-pista"><img class="tray-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20Burfi%20Sweet.jpg?width=640" alt="" loading="lazy" onerror="this.remove()"></div><h3>barfi à la noix de coco</h3><p data-i18n="sw_pista">noix de coco fraîche et lait réduit</p></article>
+        </div>
+        <div class="rail" aria-hidden="true"></div>
+      </div>
+      <p class="small" style="margin-top:16px" data-i18n="sw_note">Sélection du jour — les variétés tournent avec les saisons et les fêtes ; sans noix sur demande au comptoir.</p>
+    </div>
+  </section>
+
+  <section id="boites" style="padding-top:30px">
+    <div class="wrap">
+      <span class="eyebrow">pour offrir</span>
+      <h2 class="display-l" data-i18n="gift_h">boîtes-cadeaux</h2>
+      <p class="lede" style="margin-top:14px" data-i18n="gift_lede">Assorties au goût du jour ou composées à votre choix, devant la vitrine — dites-nous l'occasion, on s'occupe du reste.</p>
+      <div class="gift">
+        <div class="gcard">
+          <div class="wt" data-i18n="g1_w">petit format</div>
+          <div class="sz" data-i18n="g1_t">la petite attention</div>
+          <ul><li data-i18n="g1_a">quelques morceaux choisis</li><li data-i18n="g1_b">parfaite pour dire merci</li></ul>
+        </div>
+        <div class="gcard mid">
+          <div class="wt" data-i18n="g2_w">format classique</div>
+          <div class="sz" data-i18n="g2_t">la classique</div>
+          <ul><li data-i18n="g2_a">l'assortiment de la maison</li><li data-i18n="g2_b">le format le plus offert</li></ul>
+        </div>
+        <div class="gcard">
+          <div class="wt" data-i18n="g3_w">grand format</div>
+          <div class="sz" data-i18n="g3_t">la grande occasion</div>
+          <ul><li data-i18n="g3_a">mariages, bureaux, gurdwara</li><li data-i18n="g3_b">commandes de fête sur réservation</li></ul>
+        </div>
+      </div>
+      <div style="margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <a class="btn btn-kesar" href="tel:+15142730407" data-i18n="gift_cta">commander une boîte — 514 273-0407</a>
+        <a class="btn btn-ghost" href="mailto:malhi@malhisweets.ca" data-i18n="gift_mail">écrire au comptoir</a>
+      </div>
+      <p class="small" style="margin-top:22px" data-i18n="fest_p">On prépare les fêtes avec vous :</p>
+      <div class="fest">
+        <span>Diwali</span><span>Vaisakhi</span><span>Eid</span><span>Rakhi</span><span data-i18n="fest_wed">mariages</span><span data-i18n="fest_office">bureaux &amp; événements</span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════ NOS 30 ANS ══════════════════════════ -->
+<div data-page="/30-ans">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">1996 → 2026</span>
+      <h1 class="display-l" data-i18n="yr_h">trente ans, une adresse</h1>
+      <p class="lede" data-i18n="yr_lede">Malhi Sweets ouvre en 1996 au 880, rue Jarry Ouest, à Parc-Extension. Trois décennies plus tard, la cuisine, le tandoor et la vitrine à mithai n'ont pas changé d'adresse — ni d'idée.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <blockquote class="story-quote">
+          <p>“Thirty years ago, a seed was planted in Parc-Extension…” <span data-i18n="yr_qmore">— la suite du mot d'anniversaire de la famille, publié sur notre page Facebook.</span></p>
+          <footer>— publication Facebook de la maison, 2026 · facebook.com/malhisweets</footer>
+        </blockquote>
+        <p class="lede" data-i18n="yr_p1">Le quartier a changé, les habitués sont restés. On sert toujours les thalis du midi, le curry de chèvre du dimanche, et les boîtes de barfi qui traversent la ville pour les fêtes.</p>
+        <p class="lede" style="margin-top:16px" data-i18n="yr_p2">Cette page se souvient aussi de notre premier site, fait vers 2014 — musique d'accueil comprise. Il nous a bien servi ; celui-ci prend la relève, en silence.</p>
+      </div>
+      <div class="photo-duo">
+        <div class="ph" style="aspect-ratio:3/4" data-tint="rose">
+          <img src="https://malhisweets.ca/images/Malhi-with-Dishes.jpg" alt="Les plats de la maison" loading="lazy" onload="phOk(this)" onerror="phFail(this)">
+          <div class="ph-fill"><b data-i18n="ph_dishes">photo : les plats de la maison</b><span>Malhi-with-Dishes.jpg — malhisweets.ca</span></div>
+        </div>
+        <div class="ph" style="aspect-ratio:3/4" data-tint="creme">
+          <img src="https://malhisweets.ca/images/Curries.jpg" alt="Currys mijotés" loading="lazy" onload="phOk(this)" onerror="phFail(this)">
+          <div class="ph-fill"><b data-i18n="ph_curries">photo : les currys</b><span>Curries.jpg — malhisweets.ca</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ribbon-sec">
+    <div class="wrap">
+      <span class="eyebrow">la ligne du temps</span>
+      <h2 class="display-l" data-i18n="yr_rib_h">quelques repères</h2>
+      <div class="ribbon">
+        <div class="mile"><div class="yr">1996</div><p data-i18n="rib_1">Ouverture au 880, rue Jarry Ouest — la cuisine et le comptoir sous le même toit.</p></div>
+        <div class="mile"><div class="yr">2010s</div><p><span data-i18n="rib_2">Les années 2010 — notre premier site web, musique d’accueil comprise.</span></p></div>
+        <div class="mile"><div class="yr">auj.</div><p><span data-i18n="rib_3">Livraison sur UberEats et SkipTheDishes — Parc-Ex aux quatre coins de l’île.</span></p></div>
+        <div class="mile"><div class="yr">2026</div><p data-i18n="rib_4">Trente ans. Merci Montréal — la vitrine, elle, n'a pas bougé.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap" style="text-align:center">
+      <h2 class="display-m" data-i18n="yr_cta_h">venez trinquer au lassi avec nous</h2>
+      <div style="margin-top:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn-kesar" href="#/contact" data-nav data-i18n="cta_visit">nous trouver</a>
+        <a class="btn btn-ghost" href="#/menu" data-nav data-i18n="cta_fullmenu">voir le menu complet</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════ CONTACT ══════════════════════════ -->
+<div data-page="/contact">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow vert">parc-extension</span>
+      <h1 class="display-l" data-i18n="ct_h">passez nous voir</h1>
+      <p class="lede" data-i18n="ct_lede">Salle à manger, comptoir à emporter et commandes de sucreries — au même 880 depuis 1996.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="ccard">
+          <h3 data-i18n="ct_addr">adresse</h3>
+          <p>880, rue Jarry Ouest<br>Montréal (Parc-Extension), QC&nbsp;&nbsp;H3N 2P1</p>
+          <p class="small" style="margin-top:8px"><span data-i18n="ct_metro">Métro Parc à proximité ; stationnement dans les rues voisines.</span></p>
+          <div style="margin-top:14px"><a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Malhi+Sweets+880+Rue+Jarry+O+Montr%C3%A9al+QC+H3N+2P1" data-i18n="ct_maps">ouvrir dans google maps</a></div>
+        </div>
+        <div class="ccard">
+          <h3 data-i18n="ct_reach">nous joindre</h3>
+          <p><a class="big" href="tel:+15142730407">514 273-0407</a></p>
+          <p style="margin-top:6px"><a href="mailto:malhi@malhisweets.ca">malhi@malhisweets.ca</a></p>
+          <p class="small" style="margin-top:10px"><a href="https://www.facebook.com/malhisweets/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/malhisweets/" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+        <div class="ccard">
+          <h3 data-i18n="ct_order">commander</h3>
+          <p class="small" data-i18n="ct_order_p">Livraison par nos partenaires, à emporter par téléphone.</p>
+          <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+            <a class="btn btn-kesar" href="https://www.ubereats.com/ca/store/malhi-restaurant/xgs4VpYxTEigfZ6CnDOpLg" target="_blank" rel="noopener">Uber Eats</a>
+            <a class="btn btn-kesar" style="background:#F36D00" href="https://www.skipthedishes.com/malhi-sweets" target="_blank" rel="noopener">SkipTheDishes</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 class="display-m" style="margin-bottom:16px" data-i18n="ct_hours">heures d'ouverture</h3>
+        <table class="hours-tbl">
+          <tr><td data-i18n="d_mon">lundi</td><td>11 h – 22 h 30</td></tr>
+          <tr class="closed"><td data-i18n="d_tue">mardi</td><td data-i18n="d_closed">fermé</td></tr>
+          <tr><td data-i18n="d_wed">mercredi</td><td>11 h – 22 h 30</td></tr>
+          <tr><td data-i18n="d_thu">jeudi</td><td>11 h – 22 h 30</td></tr>
+          <tr><td data-i18n="d_fri">vendredi</td><td>11 h – 22 h 30</td></tr>
+          <tr><td data-i18n="d_sat">samedi</td><td>11 h – 22 h 30</td></tr>
+          <tr><td data-i18n="d_sun">dimanche</td><td>11 h – 22 h 30</td></tr>
+        </table>
+        <p class="small" style="margin-top:12px" data-i18n="ct_hours_src">Source : fiche Google, juillet 2026. Les jours fériés peuvent différer — appelez avant de passer.</p>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fbrand">malhi sweets</div>
+        <p class="small" style="color:rgba(251,245,233,.8);margin-top:10px;max-width:32ch" data-i18n="f_tag">Restaurant punjabi et comptoir de mithai — Parc-Extension, Montréal, depuis 1996.</p>
+        <p style="margin-top:14px;font-size:14px">880, rue Jarry Ouest<br>Montréal, QC&nbsp;&nbsp;H3N 2P1</p>
+      </div>
+      <div>
+        <h4 data-i18n="f_hours">heures</h4>
+        <div class="fhours">
+          <span><b data-i18n="f_wedmon">mer – lun</b> · 11 h – 22 h 30</span>
+          <span class="fclosed" data-i18n="f_tue">mardi — fermé</span>
+          <span class="small" style="color:rgba(251,245,233,.65)" data-i18n="f_src">source : fiche google · 2026</span>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="f_nav">explorer</h4>
+        <ul>
+          <li><a href="#/" data-nav data-i18n="nav_home">accueil</a></li>
+          <li><a href="#/menu" data-nav data-i18n="nav_menu">menu du restaurant</a></li>
+          <li><a href="#/sucreries" data-nav data-i18n="nav_sweets">sucreries &amp; boîtes-cadeaux</a></li>
+          <li><a href="#/30-ans" data-nav data-i18n="nav_years">nos 30 ans</a></li>
+          <li><a href="#/contact" data-nav data-i18n="nav_contact">contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="f_order">commander &amp; suivre</h4>
+        <ul>
+          <li><a href="tel:+15142730407">514 273-0407</a></li>
+          <li><a href="mailto:malhi@malhisweets.ca">malhi@malhisweets.ca</a></li>
+          <li><a href="https://www.ubereats.com/ca/store/malhi-restaurant/xgs4VpYxTEigfZ6CnDOpLg" target="_blank" rel="noopener">Uber Eats</a></li>
+          <li><a href="https://www.skipthedishes.com/malhi-sweets" target="_blank" rel="noopener">SkipTheDishes</a></li>
+          <li><a href="https://www.facebook.com/malhisweets/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/malhisweets/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="big-word" aria-hidden="true">trente ans de douceur</div>
+    <div class="fbase">
+      <span>© 2026 Malhi Sweets Restaurant et Sucreries · <span data-i18n="f_since">depuis 1996</span></span>
+      <span data-i18n="f_pre">1996 – 2026 · trente ans de douceur</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ————— repli photo : vraie image sinon pastille stylée ————— */
+function phOk(img){img.closest('.ph').classList.add('loaded')}
+function phFail(img){img.remove()}
+
+/* ————— i18n : FR capturé du DOM, EN fourni ————— */
+const EN = {
+  top_open:"open wed – mon · 11 am to 10:30 pm", top_closed:"closed tuesdays",
+  brand_sub:"restaurant · sweets · 1996",
+  nav_home:"home", nav_menu:"restaurant menu", nav_sweets:"sweets & gift boxes", nav_years:"our 30 years", nav_contact:"contact",
+  cta_sweets:"sweets", cta_order:"order", pick_platform:"choose a platform", delivery:"delivery", takeout_tel:"takeout — give us a call",
+  hero_ph:"malhi sweets · 880 jarry west", hero_1:"thirty years", hero_2:"of sweetness",
+  hero_lede:"Punjabi restaurant and mithai counter, on the corner of Jarry West since 1996. Curries simmer in the kitchen; the sweets wait behind the glass.",
+  cta_giftbox:"gift boxes", badge_src:"based on 1,094 Google reviews", hero_credit:"photo: our SkipTheDishes listing", case_lb:"weighed by the pound, at the counter", g1_w:"small box", g2_w:"the classic box", g3_w:"the big box", mq5:"94% recommend",
+  place_h:"the parc-ex counter",
+  place_p:"A family dining room, a roaring tandoor, and a case of house-made sweets. Come for a lunch thali, leave with half a pound of barfi.",
+  place_c1:"Punjabi cooking made in-house since 1996", place_c2:"fresh milk mithai — sold by the pound", place_c3:"dine-in, takeout and delivery",
+  ph_door:"photo: the door on jarry", ph_thali:"photo: the thali",
+  case_h:"the mithai case", case_p:"House-made milk sweets, weighed at the counter like day one. Today's selection — the exact list moves with the season.",
+  case_tag:"— made in-house, weighed in front of you —",
+  sw_laddu:"roasted chickpea flour, ghee, cardamom", sw_jamun:"milk dumplings in syrup — also on the dessert menu",
+  sw_barfi:"slow-reduced khoya, crushed pistachio", sw_jalebi:"crisp spirals, saffron syrup",
+  sw_rasmalai:"poached paneer, cardamom-reduced milk", sw_kaju:"finely ground cashew, the classic diamonds",
+  sw_rose:"rose-water pink — the one that gave this site its palette", sw_milk:"caramelized milk, soft centre", sw_pista:"fresh coconut and reduced milk",
+  case_drag:"drag the case →", cta_giftbox_long:"order a gift box", cta_call:"call the counter",
+  teaser_eb:"from the kitchen, noon and night", teaser_h:"the house classics",
+  tz1:"potato patties, methi sauce", tz2:"the plate — chickpeas & yogurt", tz3:"fresh spinach, chickpea flour",
+  tz4:"clay oven, tomatoes & methi", tz5:"the pride of the menu", tz6:"veg or not — naan and salad included",
+  tz7:"minced and grilled — naan and salad included", tz8:"from the tandoor, blistering hot",
+  teaser_note:"— prices from our delivery menu, July 2026.",
+  cta_fullmenu:"see the full menu",
+  rib_h:"thirty years, four markers",
+  rib_1:"Doors open at 880 Jarry West — the kitchen and the counter under one roof.",
+  rib_2:"The 2010s — our first website, welcome music included.",
+  rib_3:"Delivering on UberEats and SkipTheDishes — Parc-Ex across the island.",
+  rib_4:"Thirty years. Thank you, Montreal — the case hasn't moved an inch.",
+  cta_story:"read our story",
+  mq3:"4.3 ★ on google — 1,094 reviews",
+  band_eb:"tonight, it's jarry west", band_h:"the table's been set since 1996",
+  band_p:"Drop by the counter, call for takeout, or get it delivered.",
+  cta_visit:"find us", band_tue:"psst — we're closed on tuesdays.",
+  menu_h:"the house menu",
+  menu_lede:"House Punjabi cooking — appetizers fried to order, slow-simmered curries, breads from the tandoor. The green square marks vegetarian dishes.",
+  menu_note:"Prices from our delivery menu (July 2026) — dine-in and counter prices may differ slightly. Nut-free or milder: just ask.",
+  sw_h:"the sweets counter",
+  sw_lede:"House-made milk mithai — barfi, laddu, jalebi, rasmalai — weighed by the pound and boxed to give. For festivals and large orders, call a few days ahead.",
+  sw_note:"Today’s selection — varieties turn with the seasons and festivals; nut-free on request at the counter.",
+  gift_h:"gift boxes",
+  gift_lede:"Assorted from today’s case or composed to your liking, right at the glass — tell us the occasion, we’ll handle the rest.",
+  g1_t:"the small thank-you", g1_a:"a few chosen pieces", g1_b:"perfect for saying thanks",
+  g2_t:"the classic", g2_a:"the house assortment", g2_b:"our most-gifted size",
+  g3_t:"the big occasion", g3_a:"weddings, offices, gurdwara", g3_b:"festival orders by reservation",
+  gift_cta:"order a box — 514 273-0407", gift_mail:"email the counter",
+  fest_p:"We prep the festivals with you:", fest_wed:"weddings", fest_office:"offices & events",
+  yr_h:"thirty years, one address",
+  yr_lede:"Malhi Sweets opens in 1996 at 880 Jarry West, in Parc-Extension. Three decades on, the kitchen, the tandoor and the mithai case haven't changed address — or minds.",
+  yr_qmore:"— the rest of the family's anniversary note, posted on our Facebook page.",
+  yr_p1:"The neighbourhood changed; the regulars stayed. We still serve the lunch thalis, the Sunday goat curry, and the barfi boxes that cross the city for the holidays.",
+  yr_p2:"This page also remembers our first website, built around 2014 — welcome music included. It served us well; this one takes over, quietly.",
+  ph_dishes:"photo: the house dishes", ph_curries:"photo: the curries",
+  yr_rib_h:"a few markers", yr_rib_2:"A family milestone to confirm with the Malhis — expansion, next generation, a defining moment.",
+  yr_cta_h:"come raise a lassi with us",
+  ct_h:"come see us", ct_lede:"Dining room, takeout counter and sweets orders — at the same 880 since 1996.",
+  ct_addr:"address", ct_metro:"Parc or De Castelnau metro, a few minutes on foot.",
+  ct_maps:"open in google maps", ct_reach:"reach us", ct_order:"order",
+  ct_order_p:"Delivery through our partners, takeout by phone.",
+  ct_hours:"opening hours",
+  d_mon:"monday", d_tue:"tuesday", d_wed:"wednesday", d_thu:"thursday", d_fri:"friday", d_sat:"saturday", d_sun:"sunday", d_closed:"closed",
+  ct_hours_src:"Source: Google listing, July 2026. Holiday hours may differ — call before you come.",
+  f_tag:"Punjabi restaurant and mithai counter — Parc-Extension, Montreal, since 1996.",
+  f_hours:"hours", f_wedmon:"wed – mon", f_tue:"tuesday — closed", f_src:"source: google listing · 2026",
+  f_nav:"explore", f_order:"order & follow",
+  f_since:"since 1996",
+  f_pre:"1996 – 2026 · thirty years of sweetness"
+};
+const FR = {};
+document.querySelectorAll('[data-i18n]').forEach(el=>{FR[el.dataset.i18n] ??= el.innerHTML});
+function setLang(l){
+  document.documentElement.lang = l;
+  const dict = l==='en' ? EN : FR;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.dataset.i18n;
+    if(dict[k]!==undefined) el.innerHTML = dict[k];
+  });
+  document.querySelectorAll('[data-fr][data-en]').forEach(el=>{
+    el.textContent = l==='en' ? el.dataset.en : el.dataset.fr;
+  });
+  document.querySelectorAll('[data-setlang]').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.setlang===l)));
+}
+document.querySelectorAll('[data-setlang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.setlang)));
+
+/* ————— mini-routeur par hash : #/ · #/menu · #/sucreries · #/30-ans · #/contact ————— */
+const pages=[...document.querySelectorAll('main [data-page]')];
+function route(){
+  let h=(location.hash||'#/').replace(/^#/,'');
+  if(!pages.some(p=>p.dataset.page===h)) h='/';
+  pages.forEach(p=>p.classList.toggle('on',p.dataset.page===h));
+  document.querySelectorAll('nav.main a[data-nav]').forEach(a=>{
+    const t=a.getAttribute('href').replace(/^#/,'');
+    if(t===h) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+  });
+  document.getElementById('mainnav').classList.remove('open');
+  document.querySelector('[data-burger]').setAttribute('aria-expanded','false');
+  window.scrollTo({top:0,behavior:'instant'});
+}
+window.addEventListener('hashchange',route);
+route();
+
+/* ————— menus déroulants (sélecteur de plateforme) ————— */
+document.querySelectorAll('[data-drop]').forEach(d=>{
+  const btn=d.querySelector('button');
+  btn.addEventListener('click',e=>{
+    e.stopPropagation();
+    const open=d.classList.toggle('open');
+    btn.setAttribute('aria-expanded',String(open));
+    document.querySelectorAll('[data-drop]').forEach(o=>{if(o!==d){o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false')}});
+  });
+});
+document.addEventListener('click',()=>document.querySelectorAll('[data-drop].open').forEach(d=>{d.classList.remove('open');d.querySelector('button').setAttribute('aria-expanded','false')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('[data-drop].open').forEach(d=>{d.classList.remove('open');d.querySelector('button').setAttribute('aria-expanded','false')})});
+
+/* ————— burger mobile ————— */
+document.querySelector('[data-burger]').addEventListener('click',e=>{
+  e.stopPropagation();
+  const nav=document.getElementById('mainnav');
+  const open=nav.classList.toggle('open');
+  e.currentTarget.setAttribute('aria-expanded',String(open));
+});
+
+/* ————— marquee sans couture : dupliquer la piste ————— */
+document.querySelectorAll('[data-marq]').forEach(t=>{t.innerHTML+=t.innerHTML;t.setAttribute('aria-hidden','false')});
+</script>
+</body>
+</html>
